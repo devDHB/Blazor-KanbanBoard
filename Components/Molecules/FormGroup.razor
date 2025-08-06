@@ -1,0 +1,27 @@
+﻿@using KanbanBoard.Components.Atoms
+
+<div class="mb-4">
+    <Input 
+        @bind-Value="@Value"
+        Label="@Label"
+        Placeholder="@Placeholder"
+        Type="@Type"
+        Required="@Required"
+        Disabled="@Disabled"
+        ErrorMessage="@ErrorMessage"
+        HelpText="@HelpText"
+        Size="@InputSize" />
+</div>
+
+@code {
+    [Parameter] public string? Value { get; set; }
+    [Parameter] public EventCallback<string> ValueChanged { get; set; }
+    [Parameter] public string? Label { get; set; }
+    [Parameter] public string? Placeholder { get; set; }
+    [Parameter] public string Type { get; set; } = "text";
+    [Parameter] public bool Required { get; set; }
+    [Parameter] public bool Disabled { get; set; }
+    [Parameter] public string? ErrorMessage { get; set; }
+    [Parameter] public string? HelpText { get; set; }
+    [Parameter] public Input.InputSize InputSize { get; set; } = Input.InputSize.Medium;
+}

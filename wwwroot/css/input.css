@@ -1,0 +1,13 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+    .kanban-card {
+        @apply bg-white rounded-lg shadow-sm border border-gray-200 p-3 mb-2 cursor-pointer hover:shadow-md transition-shadow;
+    }
+
+    .kanban-column {
+        @apply bg-gray-50 rounded-lg p-3 min-h-96 w-72;
+    }
+}

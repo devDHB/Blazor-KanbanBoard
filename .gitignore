@@ -1,0 +1,248 @@
+# Created by https://www.gitignore.io/api/aspnetcore,visualstudio,dotnetcore
+
+## ASP.NET Core
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+## .NET Core
+*.swp
+*.*~
+project.lock.json
+.DS_Store
+*.pyc
+nupkg/
+
+dist/
+wwwroot/dist/
+ClientApp/dist/
+
+## Visual Studio Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+## Visual Studio
+.vs/
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# User-specific files (MonoDevelop/Xamarin Studio)
+*.userprefs
+
+## Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+build/
+bld/
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+msbuild.log
+msbuild.err
+msbuild.wrn
+
+## NuGet
+*.nupkg
+# The packages folder can be ignored because of Package Restore
+**/packages/*
+# except build/, which is used as an MSBuild target.
+!**/packages/build/
+# Uncomment if necessary however generally it will be regenerated when needed
+#!**/packages/repositories.config
+# NuGet v3's project.json files produces more ignoreable files
+*.nuget.props
+*.nuget.targets
+
+## Microsoft Azure Web App publish settings. Comment the next line if you want to
+# checkin your Azure Web App publish settings, but sensitive information contained
+# in these files may be visible to others. Comment or remove the following line
+# if you wish to checkin your Azure Web App publish settings but you want to explicitly 
+# hide the password. 
+#*.PublishSettings
+
+## Microsoft Azure build Output
+csx/
+*.build.csdef
+
+## Docker
+Dockerfile*
+docker-compose*
+.dockerignore
+
+## Node.js (for TailwindCSS)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.yarn-integrity
+
+# Optional npm cache directory
+.npm
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+## TailwindCSS
+# Keep input.css but ignore output.css
+wwwroot/css/output.css
+
+## Database
+*.db
+*.sqlite
+*.sqlite3
+*.db3
+
+## Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+## Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+## Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+## Coverage directory used by tools like istanbul
+coverage/
+
+## nyc test coverage
+.nyc_output
+
+## Grunt intermediate storage (https://gruntjs.com/creating-plugins#storing-task-files)
+.grunt
+
+## Bower dependency directory (https://bower.io/)
+bower_components
+
+## Compiled binary addons (https://nodejs.org/api/addons.html)
+build/Release
+
+## Dependency directories
+jspm_packages/
+
+## TypeScript cache
+*.tsbuildinfo
+
+## Optional eslint cache
+.eslintcache
+
+## Microbundle cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+## Optional REPL history
+.node_repl_history
+
+## Output of 'npm pack'
+*.tgz
+
+## Yarn Integrity file
+.yarn-integrity
+
+## parcel-bundler cache (https://parceljs.org/)
+.cache
+.parcel-cache
+
+## Next.js build output
+.next
+
+## Nuxt.js build / generate output
+.nuxt
+
+## Storybook build outputs
+.out
+.storybook-out
+
+## Temporary folders
+tmp/
+temp/
+
+## IDE - VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+## IDE - JetBrains
+# Covers JetBrains IDEs: IntelliJ, RubyMine, PhpStorm, AppCode, PyCharm, CLion, Android Studio and WebStorm
+# Reference: https://intellij-support.jetbrains.com/hc/en-articles/206544839
+
+# User-specific stuff
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/usage.statistics.xml
+.idea/**/dictionaries
+.idea/**/shelf
+
+# Generated files
+.idea/**/contentModel.xml
+
+# Sensitive or high-churn files
+.idea/**/dataSources/
+.idea/**/dataSources.ids
+.idea/**/dataSources.local.xml
+.idea/**/sqlDataSources.xml
+.idea/**/dynamic.xml
+.idea/**/uiDesigner.xml
+.idea/**/dbnavigator.xml
+
+## OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+## Custom - Project specific
+# Connection strings (if using appsettings)
+appsettings.Development.json
+appsettings.Production.json
+
+# Keep appsettings template but not actual config
+!appsettings.json
+
+# Migration files (comment if you want to track migrations)
+# Migrations/
+
+# Test results
+TestResults/
+
+# Backup files
+*.bak
+*.tmp
+
+## TailwindCSS specific
+package-lock.json
+# Keep package.json but ignore lock files

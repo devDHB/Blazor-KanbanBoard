@@ -1,0 +1,70 @@
+﻿<div class="w-full">
+    @if (!string.IsNullOrEmpty(Label))
+    {
+        <label class="block text-sm font-medium text-gray-700 mb-2">
+            @Label
+            @if (Required)
+            {
+                <span class="text-red-500">*</span>
+            }
+        </label>
+    }
+
+    <input @bind="@Value"
+           @bind:event="@BindEvent"
+           class="@GetInputClasses()"
+           type="@Type"
+           placeholder="@Placeholder"
+           disabled="@Disabled"
+           required="@Required" />
+
+    @if (!string.IsNullOrEmpty(ErrorMessage))
+    {
+        <p class="mt-1 text-sm text-red-600">@ErrorMessage</p>
+    }
+
+    @if (!string.IsNullOrEmpty(HelpText))
+    {
+        <p class="mt-1 text-sm text-gray-500">@HelpText</p>
+    }
+</div>
+
+@code {
+    [Parameter] public string? Value { get; set; }
+    [Parameter] public EventCallback<string> ValueChanged { get; set; }
+    [Parameter] public string? Label { get; set; }
+    [Parameter] public string? Placeholder { get; set; }
+    [Parameter] public string Type { get; set; } = "text";
+    [Parameter] public bool Required { get; set; }
+    [Parameter] public bool Disabled { get; set; }
+    [Parameter] public string? ErrorMessage { get; set; }
+    [Parameter] public string? HelpText { get; set; }
+    [Parameter] public InputSize Size { get; set; } = InputSize.Medium;
+    [Parameter] public string BindEvent { get; set; } = "onchange";
+
+    private string GetInputClasses()
+    {
+        var baseClasses = "block w-full rounded-md border-gray-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 disabled:bg-gray-100 disabled:cursor-not-allowed";
+
+        var sizeClasses = Size switch
+        {
+            InputSize.Small => "px-3 py-1.5 text-sm",
+            InputSize.Medium => "px-3 py-2 text-sm",
+            InputSize.Large => "px-4 py-3 text-base",
+            _ => "px-3 py-2 text-sm"
+        };
+
+        var errorClasses = !string.IsNullOrEmpty(ErrorMessage)
+            ? "border-red-300 focus:border-red-500 focus:ring-red-500"
+            : "";
+
+        return $"{baseClasses} {sizeClasses} {errorClasses}".Trim();
+    }
+
+    public enum InputSize
+    {
+        Small,
+        Medium,
+        Large
+    }
+}
